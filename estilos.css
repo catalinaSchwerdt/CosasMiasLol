@@ -22,7 +22,9 @@ header {
     text-align: center;
 }
 
-
+body {
+    background-image: url= "/Imagenes/TheOwlHouseImg2.jpg"; background-size: cover;
+}
 
 #Titulo{
     color: rgb(255, 191, 54);
